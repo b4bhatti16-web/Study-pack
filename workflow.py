@@ -16,7 +16,7 @@ Avoid unsupported claims and fabricated references.
 """
 
 
-def call_groq(client, model, prompt, max_tokens=6000):
+def call_groq(client, model, prompt, max_tokens=2500):
 
     for attempt in range(3):
 
