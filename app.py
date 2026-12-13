@@ -1,10 +1,10 @@
 
 import os
 import streamlit as st
-from dotenv import load_dotenv
+
 from workflow import run_study_workflow
 
-load_dotenv()
+
 
 st.set_page_config(
     page_title="AI Study Pack Generator",
